@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Página no encontrada | CitaBridge</title>
 <meta name="description" content="Página no encontrada">
@@ -20,12 +20,13 @@
 <link rel="icon" href="/logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/icon-180.png">
 <link rel="stylesheet" href="/site.css">
+<script src="/lang.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Ir al contenido</a>
-<p class="status">En desarrollo. Todavía no está disponible para clínicas ni pacientes.</p>
+<div class="offer" lang="en" hidden><span>This page is also in English.</span><a href="/en/" hreflang="en">Read it in English</a><button type="button">No, thanks</button></div>
 <header class="wrap"><nav aria-label="Principal"><a class="brand" href="/"><img src="/logo.svg" width="36" height="36" alt="">CitaBridge</a><a class="lang" href="/en/" hreflang="en" lang="en">English</a></nav></header>
 <main id="main" class="wrap text"><h1>Página no encontrada</h1><p class="lead">Esta dirección no existe. <span lang="en">This address does not exist.</span></p><p class="row"><a class="btn" href="/">Ir al inicio</a><a class="btn quiet" href="/en/" lang="en">Go to the home page</a></p></main>
-<footer><div class="wrap"><span>CitaBridge es un producto en desarrollo.</span><a href="/privacidad/">Aviso de privacidad</a><a href="https://www.instagram.com/citabridgeapp/" rel="noopener">Instagram</a></div></footer>
+<footer><div class="wrap"><span>CitaBridge</span><a href="/privacidad/">Aviso de privacidad</a><a href="mailto:hola@citabridge.com">hola@citabridge.com</a><a href="https://www.instagram.com/citabridgeapp/" rel="noopener">Instagram</a></div></footer>
 </body>
 </html>
